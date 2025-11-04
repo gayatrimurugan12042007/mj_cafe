@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJ Cafe - Our Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <img src="img/logo.png" alt="MJ Cafe Logo">
+                <span>MJ Cafe</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="search">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="user-account">
+                    <i class="fas fa-user-circle"></i>
+                    <span>Login</span>
+                </div>
+            </div>
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <section class="menu-page-header">
+        <div class="container">
+            <h1>Our Delicious Menu</h1>
+            <p>Explore a world of flavors, from gourmet burgers to refreshing beverages.</p>
+        </div>
+    </section>
+
+    <section class="menu-listing">
+        <div class="container">
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="burgers">Burgers</button>
+                <button class="category-btn" data-category="starters">Starters</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+                <button class="category-btn" data-category="drinks">Drinks</button>
+            </div>
+
+            <div class="menu-section" data-category="burgers">
+                <h3>Gourmet Burgers</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="img/burger1.jpg" alt="Classic MJ Burger">
+                        <h3>Classic MJ Burger</h3>
+                        <p>Juicy beef patty, cheddar cheese, lettuce, tomato, special sauce.</p>
+                        <span class="price">$12.99</span>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="menu-item">
+                        <img src="img/burger2.jpg" alt="Spicy Chicken Burger">
+                        <h3>Spicy Chicken Burger</h3>
+                        <p>Crispy chicken, hot sauce, coleslaw, pickle.</p>
+                        <span class="price">$11.50</span>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-section" data-category="starters">
+                <h3>Appetizers & Starters</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="img/fries.jpg" alt="Loaded Fries">
+                        <h3>Loaded Fries</h3>
+                        <p>Crispy fries topped with cheese, bacon, and jalapenos.</p>
+                        <span class="price">$7.00</span>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="menu-item">
+                        <img src="img/wings.jpg" alt="BBQ Wings">
+                        <h3>BBQ Chicken Wings</h3>
+                        <p>Tender chicken wings tossed in our smoky BBQ sauce.</p>
+                        <span class="price">$9.50</span>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-section" data-category="desserts">
+                <h3>Sweet Endings</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="img/cheesecake.jpg" alt="New York Cheesecake">
+                        <h3>New York Cheesecake</h3>
+                        <p>Creamy cheesecake with a graham cracker crust.</p>
+                        <span class="price">$6.50</span>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="menu-item">
+                        <img src="img/brownie.jpg" alt="Fudgy Brownie">
+                        <h3>Warm Fudgy Brownie</h3>
+                        <p>Served with a scoop of vanilla ice cream.</p>
+                        <span class="price">$5.00</span>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-section" data-category="drinks">
+                <h3>Coffee & Beverages</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="img/coffee.jpg" alt="Espresso">
+                        <h3>Espresso</h3>
+                        <p>Rich and aromatic single or double shot.</p>
+                        <span class="price">$3.00</span>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="menu-item">
+                        <img src="img/latte.jpg" alt="Cafe Latte">
+                        <h3>Cafe Latte</h3>
+                        <p>Smooth espresso with steamed milk.</p>
+                        <span class="price">$4.50</span>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-col">
+                <h3>MJ Cafe</h3>
+                <p>Delicious food, delightful experiences.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Order Tracking (Future)</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Cafe Street, City, Country</p>
+                <p><i class="fas fa-phone"></i> +123 456 7890</p>
+                <p><i class="fas fa-envelope"></i> info@mjcafe.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 MJ Cafe. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="customize-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Customize Your <span id="custom-item-name">Item Name Placeholder</span></h2>
+            
+            <div class="customization-options">
+                
+                <div class="option-group">
+                    <h4>Choose Size</h4>
+                    <label><input type="radio" name="size" value="regular" checked> Regular (Base Price)</label>
+                    <label><input type="radio" name="size" value="large"> Large (+$3.00)</label>
+                </div>
+
+                <div class="option-group">
+                    <h4>Extra Toppings (+$0.50 each)</h4>
+                    <label><input type="checkbox" name="topping" value="bacon"> Bacon</label>
+                    <label><input type="checkbox" name="topping" value="jalapenos"> Jalapeños</label>
+                    <label><input type="checkbox" name="topping" value="extra-cheese"> Extra Cheese</label>
+                </div>
+
+                <div class="option-group">
+                    <h4>Special Instructions</h4>
+                    <textarea id="special-instructions" placeholder="E.g., No onions, well done..."></textarea>
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+                <span id="custom-total">Total: $0.00</span>
+                <button class="btn btn-primary" id="add-to-cart-final">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
